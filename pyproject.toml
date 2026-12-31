@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="dev-utils-cli"
+version="0.1.0"
+description="Dev utilities CLI — JSON/YAML formatting, hashes, UUIDs, passwords, encoding and cron explanations"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors=[{name="Akewushola Abdulbakri Temitope"}]
+keywords=['devtools', 'cli', 'json', 'utilities']
+classifiers=["License :: OSI Approved :: MIT License","Programming Language :: Python :: 3"]
+
+[project.scripts]
+dev-utils-cli="dev_utils.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
